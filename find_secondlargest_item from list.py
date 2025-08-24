@@ -15,3 +15,5 @@ for b in nums:
             second_max = max(nums)
             print("second largest item is: ", second_max)
             break
+# output:
+# 1221
